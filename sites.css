@@ -1,0 +1,85 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(90deg, #1abc9c, #f39c12, #3498db, #f1c40f);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Introdução */
+.introducao {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #ffffff;
+    border-left: 10px solid #1abc9c; /* verde */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.introducao h2 {
+    margin-bottom: 1rem;
+    color: #3498db; /* azul */
+}
+
+.introducao p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+/* Galeria */
+.galeria {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+}
+
+.galeria h2 {
+    margin-bottom: 1.5rem;
+    color: #f39c12; /* laranja */
+}
+
+.galeria img {
+    width: 250px;
+    height: auto;
+    margin: 0.5rem;
+    border-radius: 15px;
+    border: 4px solid #f1c40f; /* amarelo */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
